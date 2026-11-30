@@ -588,6 +588,45 @@ Started: August 27, 2026
 
 ---
 
+### 51. The Very Hungry Caterpillar
+
+![Cover of The Very Hungry Caterpillar](covers/hungry-caterpillar.jpg)
+
+- **Author / illustrator:** Eric Carle
+- **Publisher:** Philomel (board book edition, 1994)
+- **ISBN:** `978-0-399-22690-8`
+- **About:** A caterpillar eats through the days of the week and turns into a butterfly. Die-cut pages.
+- **On our bookshelf:** home copy
+- **Read:** Sunday, November 29, 2026 · Mitch
+
+---
+
+### 52. Trucks Go
+
+![Cover of Trucks Go](covers/trucks-go.jpg)
+
+- **Author / illustrator:** Steve Light
+- **Publisher:** Chronicle Books (2008)
+- **ISBN:** `978-0-8118-6542-5`
+- **About:** Noisy trucks — garbage truck, fire engine, cement mixer, and more — with sound words.
+- **On our bookshelf:** home copy
+- **Read:** Sunday, November 29, 2026 · Mitch
+
+---
+
+### 53. Digger, Dozer, Dumper
+
+![Cover of Digger, Dozer, Dumper](covers/digger-dozer-dumper.jpg)
+
+- **Author:** Hope Vestergaard · **Illustrated by:** David Slonim
+- **Publisher:** Candlewick Press (board book, 2016)
+- **ISBN:** `978-0-7636-8893-6`
+- **About:** Sixteen rhyming poems about trucks and big machines.
+- **On our bookshelf:** home copy
+- **Read:** Sunday, November 29, 2026 · Mitch
+
+---
+
 ## Returned library loans
 
 Not on the shelf anymore. Kept so the reading record stays complete.

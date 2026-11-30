@@ -18,6 +18,22 @@ Started: August 27, 2026
 
 ---
 
+### 2026-11-29 — Sunday
+
+- **Book:** *The Very Hungry Caterpillar* (Eric Carle)
+- **Who read:** Mitch
+- **Notes:** Home copy. Board book. ISBN 978-0-399-22690-8.
+
+- **Book:** *Trucks Go* (Steve Light)
+- **Who read:** Mitch
+- **Notes:** Home copy. Chronicle Books. ISBN 978-0-8118-6542-5.
+
+- **Book:** *Digger, Dozer, Dumper* (Hope Vestergaard · David Slonim)
+- **Who read:** Mitch
+- **Notes:** Home copy. Candlewick board book. ISBN 978-0-7636-8893-6.
+
+---
+
 ### 2026-10-29 — Thursday
 
 - **Book:** *Bears on Wheels* (Stan and Jan Berenstain)
