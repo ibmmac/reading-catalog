@@ -627,6 +627,35 @@ Started: August 27, 2026
 
 ---
 
+### 54. Is a Camel a Mammal? All About Mammals
+
+![Cover of Is a Camel a Mammal?](covers/is-a-camel-a-mammal.jpg)
+
+- **Series:** The Cat in the Hat’s Learning Library
+- **Author:** Tish Rabe · **Illustrated by:** Jim Durk
+- **Publisher:** Random House / Penguin
+- **ISBN:** `978-0-679-87302-0`
+- **This copy:** “Available Exclusively in the Indian Subcontinent”
+- **About:** Laugh and learn with fun facts about mammals, from the land to the sea, the smallest (pygmy shrew) to the largest (blue whale), told in Seuss-style rhyme starring the Cat in the Hat.
+- **On our bookshelf:** home copy
+- **Read:** Tuesday, December 1, 2026 · Mitch
+
+---
+
+### 55. On the Launch Pad: A Counting Book About Rockets
+
+![Cover of On the Launch Pad](covers/on-the-launch-pad.jpg)
+
+- **Series:** Know Your Numbers
+- **Author:** Michael Dahl · **Illustrated by:** Derrick Alderman and Denise Shea
+- **Publisher:** Picture Window Books / Capstone
+- **ISBN:** `978-1-4048-1119-5`
+- **About:** A countdown from twelve to one as a space shuttle awaits liftoff. Each page has bright illustrations with hidden numbers to find. Combines outer space and math.
+- **On our bookshelf:** home copy
+- **Read:** Tuesday, December 1, 2026 · Mitch
+
+---
+
 ## Returned library loans
 
 Not on the shelf anymore. Kept so the reading record stays complete.
