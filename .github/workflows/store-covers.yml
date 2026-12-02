@@ -92,6 +92,10 @@ jobs:
           download what-were-you-thinking.jpg "https://covers.openlibrary.org/b/isbn/9781934490969-L.jpg" || true
           download fort-building-time.jpg "https://covers.openlibrary.org/b/isbn/9780399556579-L.jpg" || true
 
+          # Books 54-55 (Dec 1, 2026)
+          download is-a-camel-a-mammal.jpg "https://images3.penguinrandomhouse.com/smedia/9780679873020" || true
+          download on-the-launch-pad.jpg "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348409415i/1236859.jpg" || true
+
           ls -la covers/
 
       - name: Commit cover images
