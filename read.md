@@ -18,6 +18,18 @@ Started: August 27, 2026
 
 ---
 
+### 2026-12-01 — Tuesday
+
+- **Book:** *Is a Camel a Mammal? All About Mammals* (Tish Rabe · Jim Durk)
+- **Who read:** Mitch
+- **Notes:** Home copy. Cat in the Hat’s Learning Library. Indian Subcontinent edition.
+
+- **Book:** *On the Launch Pad: A Counting Book About Rockets* (Michael Dahl)
+- **Who read:** Mitch
+- **Notes:** Home copy. Know Your Numbers series. Countdown from 12 to 1 about a rocket launch, with hidden numbers.
+
+---
+
 ### 2026-11-29 — Sunday
 
 - **Book:** *The Very Hungry Caterpillar* (Eric Carle)
