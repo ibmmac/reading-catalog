@@ -3,7 +3,7 @@
 Local JPEG copies of every book cover used in `catalog.md` and `read.md`.
 GitHub preview loads these from the repo, so they do not depend on Amazon / Open Library / AbeBooks / Random House.
 
-All 50 covers are stored here. Filenames match the short names used in `catalog.md`.
+Filenames match the short names used in `catalog.md`.
 
 | File | Book |
 |---|---|
@@ -59,6 +59,11 @@ All 50 covers are stored here. Filenames match the short names used in `catalog.
 | `bears-on-wheels.jpg` | Bears on Wheels |
 | `what-were-you-thinking.jpg` | What Were You Thinking? |
 | `fort-building-time.jpg` | Fort Building Time |
+| `hungry-caterpillar.jpg` | The Very Hungry Caterpillar |
+| `trucks-go.jpg` | Trucks Go |
+| `digger-dozer-dumper.jpg` | Digger, Dozer, Dumper |
+| `is-a-camel-a-mammal.jpg` | Is a Camel a Mammal? All About Mammals |
+| `on-the-launch-pad.jpg` | On the Launch Pad: A Counting Book About Rockets |
 
 ## Notes
 
