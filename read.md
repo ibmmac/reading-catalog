@@ -18,6 +18,14 @@ Started: August 27, 2026
 
 ---
 
+### 2026-12-10 — Thursday
+
+- **Book:** *Big Truck, Little Island* (Chris Van Dusen)
+- **Who read:** Mitch
+- **Notes:** Home copy. Candlewick Press. ISBN 978-1-5362-0393-6. Based on a true story from Vinalhaven, Maine.
+
+---
+
 ### 2026-12-01 — Tuesday
 
 - **Book:** *Is a Camel a Mammal? All About Mammals* (Tish Rabe · Jim Durk)
