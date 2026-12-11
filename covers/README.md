@@ -64,6 +64,7 @@ Filenames match the short names used in `catalog.md`.
 | `digger-dozer-dumper.jpg` | Digger, Dozer, Dumper |
 | `is-a-camel-a-mammal.jpg` | Is a Camel a Mammal? All About Mammals |
 | `on-the-launch-pad.jpg` | On the Launch Pad: A Counting Book About Rockets |
+| `big-truck-little-island.jpg` | Big Truck, Little Island |
 
 ## Notes
 
